@@ -1,0 +1,4 @@
+From fft to srv 6296
+From dac to fft 9252947
+From dac to out 5034
+Result is 293263494406608
