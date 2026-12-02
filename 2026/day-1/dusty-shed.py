@@ -1,10 +1,10 @@
 from pathlib import Path
 
-LEAST = True
 TEST_INPUT = "test-input.txt"
 ACTUAL_INPUT = "input.txt"
 script_dir = Path(__file__).resolve().parent
 
+LEAST = True
 
 repeated_ids: [int, int] = {}
 # highest_ids: [int, str] = {}
