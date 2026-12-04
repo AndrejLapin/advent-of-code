@@ -1,0 +1,7 @@
+rro???g?g?????r???????g???yy?v?o???vb?g???y??v?or????r?o????????r??v?r
+
+a question mark can be regarded as any char
+but question mark at the same position cannot be regarded as a different char that we have already checked
+we should have a way to check what we used the previous '?' at this position as, and see available options
+if the options cannot be satisfied then we say the length not satisfactory
+so basically go some amount of characters and check if it matches, it's that simple
